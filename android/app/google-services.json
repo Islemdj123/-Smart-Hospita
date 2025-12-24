@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "561234223048",
+    "project_id": "smarthospital-b09ac",
+    "storage_bucket": "smarthospital-b09ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:561234223048:android:6618e8656f8985b73daafd",
+        "android_client_info": {
+          "package_name": "com.example.hospital"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC77kIVARvRl0LuzkkMv2sB9dv4ZqTLJrU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
